@@ -1,0 +1,11 @@
+saida/
+bin/
+obj/
+*.zip
+# arquivos do jogo nunca entram no repositório
+*.grf
+*.gpf
+*.thor
+*.act
+*.spr
+*.originais/

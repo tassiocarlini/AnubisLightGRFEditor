@@ -1,0 +1,30 @@
+﻿ANUBISLIGHTGRFEDITOR
+
+Requisito: Windows 10 ou 11. Não precisa instalar nada.
+
+COMO USAR
+1. Faça uma cópia da GRF para o primeiro teste.
+2. Abra AnubisLightGRFEditor.exe e clique em Abrir arquivo GRF.
+3. Escolha MONSTROS ou DROPS e clique em um sprite. Em MONSTROS, dá para filtrar por mapa.
+4. Mude o tamanho pelas setas, pelo slider, digitando ou arrastando a barra amarela.
+5. Em DROPS, escolha o marcador e o tamanho dele.
+6. Para mudar vários de uma vez, marque as caixas da lista e clique em Marcados.
+7. Feche o jogo e clique em Salvar GRF.
+
+ATALHOS
+Ctrl+O abre, Ctrl+S salva, Ctrl+Z desfaz, Ctrl+Y refaz. Espaço marca o sprite da lista.
+
+NÃO APAGUE A PASTA ".originais"
+Ela fica ao lado da GRF e guarda os sprites de antes da primeira mudança.
+Sem ela, não dá para voltar ao original. Se mover a GRF, leve a pasta junto.
+
+LIMITES
+- Abre GRF das versões 0x200 e 0x300, inclusive maiores que 4 GB.
+- Não abre arquivos protegidos.
+- Nem todo monstro tem mapa conhecido. Os mapas vêm da própria GRF, quando ela tem
+  os dados de navegação, ou de uma base embutida derivada do rAthena.
+- A base embutida pode ser diferente do seu servidor.
+
+NOMES EM PORTUGUÊS
+Clique em "escolher pasta do jogo" e indique a pasta que contém a pasta System.
+O programa só lê os nomes. Ele guarda essa escolha em %AppData%\AnubisLightGRFEditor.
